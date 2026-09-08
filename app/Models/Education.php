@@ -7,4 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 class Education extends Model
 {
     protected $fillable = ['resume_id', 'institution', 'degree', 'start_date', 'end_date'];
+
+    public function resume(){
+        return $this->belongsTo(Resume::class);
+    }
 }

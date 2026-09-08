@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('experiences', function (Blueprint $table) {
             $table->id();
-            $table->foreignUuid('resume_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('resume_id')->constrained('resumes')->cascadeOnDelete();
             $table->string('company');
             $table->string('position');
             $table->string('location');
