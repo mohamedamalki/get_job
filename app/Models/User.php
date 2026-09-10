@@ -47,6 +47,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    public function personalInfo(){
+        return $this->hasOne(PersonalInfo::class);
+    }
     public function resumes() {
         return $this->hasMany(Resume::class);
     }

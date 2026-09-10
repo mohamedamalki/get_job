@@ -20,9 +20,6 @@ class Resume extends Model
     public function languages(){
         return $this->hasMany(Language::class);
     }
-    public function personalInfo(){
-        return $this->hasOne(PersonalInfo::class);
-    }
     public function skills(){
         return $this->hasMany(Skill::class);
     }

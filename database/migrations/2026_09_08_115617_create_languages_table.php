@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('resume_id')->constrained('resumes')->cascadeOnDelete();
             $table->string('name');
-            $table->enum('proficiency', ['basic', 'conversational', 'fluent', 'native']);
+            $table->enum('level', ['basic', 'conversational', 'fluent', 'native']);
             $table->timestamps();
         });
     }

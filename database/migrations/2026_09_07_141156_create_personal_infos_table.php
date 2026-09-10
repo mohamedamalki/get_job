@@ -13,15 +13,12 @@ return new class extends Migration
     {
         Schema::create('personal_infos', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('resume_id')->constrained('resumes')->cascadeOnDelete();
+            $table->foreignId('user_id')->unique()->constrained('users')->cascadeOnDelete();
             $table->string('first_name');
             $table->string('last_name');
-            $table->string('job_title');
             $table->string('email');
             $table->string('phone');
-            $table->string('country');
-            $table->string('city');
-            $table->string('summary');
+            $table->string('location');
             $table->string('photo');
             $table->string('linkedin_url');
             $table->string('portfolio_url');
